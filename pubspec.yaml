@@ -1,0 +1,14 @@
+name: cod_real
+description: COD en el mundo real
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  permission_handler: ^11.3.0
+  geolocator: ^12.0.0
+flutter:
+  uses-material-design: true
